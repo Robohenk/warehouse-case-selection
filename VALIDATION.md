@@ -1,0 +1,34 @@
+# Verification record
+
+Two end-to-end fits were performed in separate fresh Python environments under the pinned requirements on the same Linux machine. The second fetched the data again from Figshare. Both downloads had the SHA-256 digest in source.json. The two fits independently selected 300 trees and produced identical binary models and predictions, volume-control results and paired estimates. All 23 files then in results (version 1.0) matched byte for byte after the descriptive supplements were regenerated. This check assesses computational reproducibility on the same platform. It is not a replication at a different warehouse or by an independent team.
+
+The separate verifier reads the raw CSV using the standard library. It does not import the feature-building, fitting or scoring modules. It checks case membership and endpoints, reconstructs the test features, replays the saved XGBoost boosters, and recomputes median predictions from training observations. It verifies each of the 71,746 test keys, targets and four prediction columns. It also checks the four scoring views, keyed by training and evaluation group, and the 30 sample identities.
+
+The pooled boundary calculation was checked independently by counting retained orders and accumulating absolute errors across all 86,400 integer seconds of a day. Recorded timestamps have integer-second precision, making this equivalent to integration over the continuous daily boundary. The checker recomputes all hourly point estimates. Primary 95% intervals were recalculated from direct resampling of date-level sums using the same seed. The validation and final learning algorithms are repeated by the fresh run. The separate verifier uses the saved fitted trees.
+
+The 11 original unit tests (version 1.0) cover ties, nonterminal observations, exact boundaries, long spans, unsupported hourly subsets, sparse medians, invalid timestamps, unseen labels, future information, split integrity, effect signs and date multiplicities.
+
+The main outcome is an offline comparison for the selected public release. The indicators depend on eventual completion. An overnight flag cannot be used at the first scan. No study of deployment, causal effects of operations or thresholds for service commitments is implied.
+
+## Version 1.1 review
+
+Six separate Codex sessions examined data preparation, predictive process monitoring, statistics, model fitting, reproduction and manuscript claims. Each received the frozen materials relevant to its role without the other sessions' conclusions. These sessions used the same computing environment and model family. Their agreement is evidence of computational consistency within the project. It cannot replace subject-matter review or an external replication.
+
+The reconstruction in audit/independent.py was developed from the event CSV, manuscript, analysis specification, plan and pinned versions. Its authoring session could see the manuscript estimates. It recorded estimates before inspecting result tables. It used no original processing or model code, saved trees or saved predictions. The initial comparison covered 126 values. The bundled extended run also refits all 30 volume controls. The 156 comparisons cover two validation scores, 48 error estimates, 24 interval endpoints, 48 hourly counts and errors, four pooled quantities and 30 changes from the size controls. The largest absolute difference from the original reports was below 8 × 10⁻¹³. See audit/compared.csv. Both implementations use XGBoost from the same package.
+
+The separate code in audit/check_intervals.py reconstructs all 180 interval rows, including the median, forecasting weights and model gaps, using direct arrays of sampled date indexes. The original estimates and bounds agree to less than 10⁻¹² minutes. The exact-code replay in verify.py matches all forecast keys and values. The data checks found 2,255 test orders sharing both endpoints with another order. One pair of earlier IDs has identical non-ID histories. There is no evidence that one member of a pair should be removed. The 216 arrivals on the last date all finish that day. This limits claims about traffic at the end of observation.
+
+Seven new tests cover the stopping code, midnight, reweighting, 24-hour boundary, sign convention, rolling starts and median backoff. The full suite contains 18 tests. The follow-up verifier checks both new tables using paired date resampling and raw forecast columns. The supplementary fits are retrospective diagnostics, labelled separately in PROTOCOL.md. All public files refer only to the Figshare study.
+
+
+The full version 1.1 run in a second pinned Python environment on the same Linux system regenerated all 38 result files byte for byte.
+
+## Version 1.2 review
+
+An editorial and computational review of the manuscript (December 2026) repeated the checks below. It was AI-assisted (Anthropic's Claude) and used a separate code path, but the same XGBoost library, so it is evidence of computational consistency rather than independent replication.
+
+- Executed: the 21 unit tests, `run.py --verify-only`, and a complete run of `run.py --out` in a fresh virtual environment (CPython 3.12.3, glibc 2.39, x86-64, two cores, about 15 minutes). All 38 result files matched the frozen results after decompression. Five gzip files and `environment.json` differed in their bytes only, through gzip compression output and the Python patch version. `run.py` now compares gzip files after decompression and reports `environment.json` separately.
+- Added `review/independent_check.py`. It rebuilds orders, partitions, prediction times and targets from the raw CSV with pandas alone, rescores the stored forecasts, recomputes the values quoted in the manuscript and compares 76 of them with the result files (tolerance 1e-6 minutes, 80 with `--refit`). With `--refit` it refits both tree models with a separately written float64 encoder, which reproduced the four primary cells to within 1e-3 minutes. It also reports the mean signed error per order cited in the Discussion. `run.py` calls it in both modes.
+- Added `tests/test_review.py` with three leakage tests. Appending later events, changing the outcome and adding orders with unseen activities leaves the features of every shared earlier prediction row unchanged, and unseen activities map to the unknown column.
+- Static inspection found no feature that uses information unavailable at the forecast time. The definition of forecast opportunities (nonterminal timestamp groups) and the eligibility of orders (at least two timestamps, valid times) use the complete order history. The exact-code replay shows that the first is observable in this log, and the second removed no orders from this release.
+- No implementation error affecting a reported estimate was found, and no result file was regenerated.

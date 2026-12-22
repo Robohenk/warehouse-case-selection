@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this software and the original dataset. See NOTICE.md for attribution."
+title: "Which warehouse orders count? Public outbound warehouse experiment"
+type: software
+authors:
+  - name: "Warehouse case-selection study contributors"
+version: "1.2.0"
+license: MIT
+keywords:
+  - predictive process monitoring
+  - case selection
+  - remaining-time prediction
+references:
+  - type: data
+    authors:
+      - family-names: "P"
+        given-names: "E"
+    title: "Warehouse outbound event log"
+    year: 2025
+    version: "1"
+    doi: "10.6084/m9.figshare.29500898.v1"
+    license: CC-BY-4.0

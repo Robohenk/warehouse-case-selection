@@ -1,0 +1,239 @@
+{
+  "bytes": 73123087,
+  "sha256": "2e6767ddd724304fe3716b0c768233e4a8db520f25780ce5ccd3795811348416",
+  "md5": "10b6913de29a7099c28dbed9cc387866",
+  "events": 330709,
+  "blank_keys": 0,
+  "bad_time_formats": 0,
+  "duplicate_full_rows": 0,
+  "duplicate_triples": 0,
+  "duplicate_order_activity": 0,
+  "within_order_decreases": 0,
+  "order_blocks_in_file": 41927,
+  "time_range": [
+    "2024-06-01 00:50:25+00:00",
+    "2024-09-30 23:32:28+00:00"
+  ],
+  "activity_counts": {
+    "S": 41927,
+    "A005": 41927,
+    "A045": 41927,
+    "A010": 41927,
+    "A015": 41927,
+    "A020": 41927,
+    "A120": 41927,
+    "A1206": 36814,
+    "A030": 143,
+    "A035": 142,
+    "A040": 121
+  },
+  "orders": 41927,
+  "single_time_orders": 0,
+  "S_at_start": 41927,
+  "A005_at_start": 41927,
+  "A120_at_finish": 41927,
+  "identical_activity_timestamp_profiles_beyond_first": 1,
+  "identical_non_id_histories_beyond_first": 1,
+  "repeated_history_orders_dated_before_august": 2,
+  "concurrent_cases_equal_closed_interval_count": 330709,
+  "max_orders_with_same_finish": 138,
+  "max_orders_with_same_start": 65,
+  "identical_start_finish_beyond_first": 4948,
+  "orders_sharing_both_endpoints": 7952,
+  "all_same_day": 22198,
+  "all_overnight": 19729,
+  "duration_seconds": {
+    "min": 19,
+    "max": 693147,
+    "under_60": 17,
+    "over_192h": 5,
+    "mean_h": 24.347630637112655,
+    "median_h": 10.1675
+  },
+  "prefixes_per_order": {
+    "3": 36,
+    "4": 673,
+    "5": 10057,
+    "6": 30978,
+    "7": 67,
+    "8": 116
+  },
+  "timestamps": 282277,
+  "tie_groups": {
+    "all": 48424,
+    "initial": 41927,
+    "middle": 2002,
+    "terminal": 4495,
+    "triple": 8
+  },
+  "tie_combinations": {
+    "A005+S": 41927,
+    "A020+A120": 4481,
+    "A010+A015": 1900,
+    "A015+A020": 102,
+    "A015+A020+A120": 7,
+    "A015+A120": 6,
+    "A010+A020+A120": 1
+  },
+  "prefixes": 240350,
+  "unbatched_nonterminal_rows": 284279,
+  "eventwise_all_but_one_final_row": 288782,
+  "endpoints_at_midnight": 0,
+  "endpoints_on_hour": 20,
+  "split": {
+    "v": "2024-08-13 00:00:00+00:00",
+    "t": "2024-08-25 00:00:00+00:00",
+    "development": 24845,
+    "validation": 3911,
+    "open_v": 253,
+    "open_v_in_train": 253,
+    "train": 29009,
+    "train_same": 15626,
+    "open_t": 336,
+    "test": 12582,
+    "test_same": 6572,
+    "test_days": 37,
+    "test_over_192h": 4
+  },
+  "manifest_orders_checked": 41927,
+  "test_prefixes_checked": 71746,
+  "test_time_to_finish_at_most_seconds": {
+    "1": 2093,
+    "5": 2717,
+    "30": 2803,
+    "60": 2934,
+    "300": 3841
+  },
+  "test_tied_initial": 12582,
+  "test_tied_middle": 592,
+  "test_tied_terminal": 1429,
+  "test_orders_sharing_both_endpoints": 2255,
+  "test_endpoint_pairs": 11212,
+  "test_duplicated_endpoint_max_size": 12,
+  "sensitivity": {
+    "original": {
+      "n": 12582,
+      "same": 6572,
+      "mae_B": 765.8686940716638,
+      "mae_S": 870.9073340363462,
+      "T": 105.03863996468249,
+      "E": -567.8389505254069,
+      "T_S": -80.55296807372245
+    },
+    "exclude_duration_over_192h": {
+      "n": 12578,
+      "same": 6572,
+      "mae_B": 764.2600363023197,
+      "mae_S": 869.2661533974947,
+      "T": 105.006117095175,
+      "E": -566.2302927560628,
+      "T_S": -80.55296807372245
+    },
+    "equal_endpoint_pair_weight": {
+      "n": 11212,
+      "same": 6052,
+      "mae_B": 740.3611945477176,
+      "mae_S": 832.1621308216597,
+      "T": 91.80093627394217,
+      "E": -539.6925113156586,
+      "T_S": -80.47138131869832
+    },
+    "192h": {
+      "strict_before": "2024-09-22 23:32:28+00:00",
+      "n": 9945,
+      "same": 5212,
+      "mae_B": 776.9667770764225,
+      "mae_S": 881.7997253273102,
+      "T": 104.83294825088763,
+      "E": -578.7792540702791,
+      "T_S": -79.6524994170149
+    },
+    "exact_maximum": {
+      "strict_before": "2024-09-22 23:00:01+00:00",
+      "n": 9943,
+      "same": 5211,
+      "mae_B": 777.0984037159694,
+      "mae_S": 881.9679890561567,
+      "T": 104.86958534018731,
+      "E": -578.899374121914,
+      "T_S": -79.64301434398911
+    },
+    "193h": {
+      "strict_before": "2024-09-22 22:32:28+00:00",
+      "n": 9939,
+      "same": 5211,
+      "mae_B": 777.0473037904405,
+      "mae_S": 881.90896359881,
+      "T": 104.8616598083695,
+      "E": -578.8482741963851,
+      "T_S": -79.64301434398911
+    },
+    "216h": {
+      "strict_before": "2024-09-21 23:32:28+00:00",
+      "n": 9742,
+      "same": 5105,
+      "mae_B": 773.5800597038036,
+      "mae_S": 878.4240394817381,
+      "T": 104.84397977793446,
+      "E": -573.952461720814,
+      "T_S": -80.47238358286651
+    },
+    "14d": {
+      "strict_before": "2024-09-16 23:32:28+00:00",
+      "n": 7844,
+      "same": 4105,
+      "mae_B": 711.7647442071502,
+      "mae_S": 814.514168352755,
+      "T": 102.74942414560473,
+      "E": -515.9853189472872,
+      "T_S": -80.30016918773966
+    }
+  },
+  "prior_same_weekday_arrivals": 2503,
+  "prior_same_weekday_same_day": 1230,
+  "last_day": {
+    "date": "2024-09-30 00:00:00+00:00",
+    "arrivals": 216,
+    "same_day": 216,
+    "latest_start": "2024-09-30 21:09:41+00:00",
+    "prior_same_weekday_arrivals": {
+      "2024-08-26": 454,
+      "2024-09-02": 458,
+      "2024-09-09": 435,
+      "2024-09-16": 567,
+      "2024-09-23": 589
+    },
+    "prior_same_weekday_same_day_share": 0.491410307630843
+  },
+  "validation_arrivals": {
+    "started_in_window": 4247,
+    "finished_before_cut": 3911,
+    "open_at_cut": 336,
+    "mean_h_observed": 19.051668797409018,
+    "mean_h_including_open": 22.949367985244486,
+    "same_pct_observed": 58.68064433648683,
+    "same_pct_including_open": 54.03814457263951
+  },
+  "sensitivity_keep_prefixes_with_min_lead_seconds": {
+    "60": {
+      "prefixes": 68816,
+      "n": 12578,
+      "same": 6568,
+      "mae_B": 775.4814164833841,
+      "mae_S": 878.2597862604943,
+      "T": 102.77836977711013,
+      "E": -567.5065679569404,
+      "T_S": -87.17944878989816
+    },
+    "300": {
+      "prefixes": 67908,
+      "n": 12556,
+      "same": 6546,
+      "mae_B": 780.5716730139627,
+      "mae_S": 882.8271027101069,
+      "T": 102.25542969614423,
+      "E": -569.5397677229427,
+      "T_S": -89.46137878658217
+    }
+  }
+}

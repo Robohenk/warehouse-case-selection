@@ -1,0 +1,14 @@
+{
+  "file_id": 56054435,
+  "machine": "x86_64",
+  "python": "3.12.16",
+  "system": "Linux",
+  "threads": 1,
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "xgboost-cpu": "3.1.3"
+  }
+}

@@ -1,0 +1,7 @@
+# Attribution and reuse
+
+The input is the unmodified file **outbound_2024_06_10_obfuscated.csv**, file 56054435, from P, E (2025), *Warehouse outbound event log*, Figshare version 1. The public [record](https://figshare.com/articles/dataset/Warehouse_outbound_event_log/29500898) lists [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Persistent identifier [10.6084/m9.figshare.29500898.v1](https://doi.org/10.6084/m9.figshare.29500898.v1). The landing page supplies the licence. The API licence fields were empty at retrieval.
+
+The analysis groups simultaneous events, constructs new prediction and error records, fits models and produces derived tables. These changes were made by the present study. Preserve credit, the licence link and an indication of changes when redistributing data or derived material. The separate code licence does not replace the licence on the source dataset. Third-party Python packages retain their own licences.
+
+The dataset accompanies Erik Penther, Michael Grohs and Jana-Rebecca Rehse, *Remaining Time Prediction in Outbound Warehouse Processes: A Case Study (Short Paper)*, 2025, [10.48550/arXiv.2509.18986](https://doi.org/10.48550/arXiv.2509.18986). The authors' [companion repository](https://github.com/ultrawaffle/ppm_remaining_time) describes the available versions. The paper's counts and the actual file record identify the selected version. Only the data file was reused.

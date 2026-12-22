@@ -1,0 +1,13 @@
+comparison,values,max_abs_difference
+validation,2,0.0
+order,12,2.2737367544323206e-13
+prefix,12,2.2737367544323206e-13
+first,12,4.547473508864641e-13
+edge,12,2.2737367544323206e-13
+order_interval_endpoints,12,5.258016244624741e-13
+weekly_blocks_interval_endpoints,12,7.673861546209082e-13
+clock_counts,24,0.0
+clock_MAEs,24,5.684341886080802e-14
+pooled_minutes,3,5.684341886080802e-14
+pooled_pct,1,0.0
+size_controls,30,3.410605131648481e-13

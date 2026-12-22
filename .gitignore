@@ -1,0 +1,7 @@
+# The public event log (73 MB) is not stored in Git. run.py downloads it from
+# Figshare into data/ and verifies its SHA-256 (see source.json).
+data/*.csv
+rerun/
+.venv/
+__pycache__/
+*.pyc

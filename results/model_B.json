@@ -1,0 +1,138 @@
+{
+  "booster_config": {
+    "learner": {
+      "generic_param": {
+        "device": "cpu",
+        "fail_on_invalid_gpu_id": "0",
+        "n_jobs": "1",
+        "nthread": "1",
+        "random_state": "2027",
+        "seed": "2027",
+        "seed_per_iteration": "0",
+        "validate_parameters": "1"
+      },
+      "gradient_booster": {
+        "gbtree_model_param": {
+          "num_parallel_tree": "1",
+          "num_trees": "300"
+        },
+        "gbtree_train_param": {
+          "process_type": "default",
+          "tree_method": "hist",
+          "updater": "grow_quantile_histmaker",
+          "updater_seq": "grow_quantile_histmaker"
+        },
+        "name": "gbtree",
+        "specified_updater": false,
+        "tree_train_param": {
+          "alpha": "0",
+          "cache_opt": "1",
+          "colsample_bylevel": "1",
+          "colsample_bynode": "1",
+          "colsample_bytree": "1",
+          "eta": "0.0500000007",
+          "gamma": "0",
+          "grow_policy": "depthwise",
+          "interaction_constraints": "",
+          "lambda": "1",
+          "learning_rate": "0.0500000007",
+          "max_bin": "256",
+          "max_cat_threshold": "64",
+          "max_cat_to_onehot": "4",
+          "max_delta_step": "0",
+          "max_depth": "5",
+          "max_leaves": "0",
+          "min_child_weight": "1",
+          "min_split_loss": "0",
+          "monotone_constraints": "()",
+          "refresh_leaf": "1",
+          "reg_alpha": "0",
+          "reg_lambda": "1",
+          "sampling_method": "uniform",
+          "sketch_ratio": "2",
+          "sparse_threshold": "0.20000000000000001",
+          "subsample": "1"
+        },
+        "updater": [
+          {
+            "hist_train_param": {
+              "debug_synchronize": "0",
+              "extmem_single_page": "0",
+              "max_cached_hist_node": "18446744073709551615"
+            },
+            "name": "grow_quantile_histmaker"
+          }
+        ]
+      },
+      "learner_model_param": {
+        "base_score": "[2.6698334E2]",
+        "boost_from_average": "1",
+        "num_class": "0",
+        "num_feature": "27",
+        "num_target": "1"
+      },
+      "learner_train_param": {
+        "booster": "gbtree",
+        "disable_default_eval_metric": "0",
+        "multi_strategy": "one_output_per_tree",
+        "objective": "reg:absoluteerror"
+      },
+      "metrics": [
+        {
+          "name": "mae"
+        }
+      ],
+      "objective": {
+        "name": "reg:absoluteerror"
+      }
+    },
+    "version": [
+      3,
+      1,
+      3
+    ]
+  },
+  "columns": [
+    "index",
+    "elapsed",
+    "gap",
+    "hour",
+    "weekday",
+    "now_A005",
+    "now_A010",
+    "now_A015",
+    "now_A020",
+    "now_A030",
+    "now_A035",
+    "now_A040",
+    "now_A045",
+    "now_A1206",
+    "now_S",
+    "now_UNKNOWN",
+    "cum_A005",
+    "cum_A010",
+    "cum_A015",
+    "cum_A020",
+    "cum_A030",
+    "cum_A035",
+    "cum_A040",
+    "cum_A045",
+    "cum_A1206",
+    "cum_S",
+    "cum_UNKNOWN"
+  ],
+  "fit_options": {
+    "colsample_bylevel": 1,
+    "colsample_bynode": 1,
+    "colsample_bytree": 1,
+    "device": "cpu",
+    "learning_rate": 0.05,
+    "max_depth": 5,
+    "n_estimators": 300,
+    "n_jobs": 1,
+    "objective": "reg:absoluteerror",
+    "random_state": 2027,
+    "subsample": 1,
+    "tree_method": "hist"
+  }
+}

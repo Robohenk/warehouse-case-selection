@@ -1,0 +1,16 @@
+{
+  "right_edge_cutoff_utc": "2024-09-22T23:32:28+00:00",
+  "random_refit_delta_quantiles_min_q25_median_q75_max": [
+    -1.426635838484117,
+    -0.35161003129638857,
+    0.23469417270649728,
+    0.8718578514166211,
+    2.4899343902534383
+  ],
+  "random_refit_mean_delta": 0.38131821215818035,
+  "seeded_refits_exceeding_restricted_delta": 0,
+  "test_days": 37,
+  "clock_minimum_delta_hour": 17,
+  "clock_maximum_delta_hour": 9,
+  "share_abs_error_overnight_equal_orders": 0.8649408595434189
+}

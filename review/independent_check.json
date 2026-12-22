@@ -1,0 +1,156 @@
+{
+ "events": 330709,
+ "first_event": "2024-06-01 00:50:25+00:00",
+ "last_event": "2024-09-30 23:32:28+00:00",
+ "duplicate_order_time_activity": 0,
+ "orders": 41927,
+ "orders_single_timestamp": 0,
+ "duration_h": {
+  "median": 10.1675,
+  "mean": 24.347630637112655,
+  "max": 192.54083333333332
+ },
+ "orders_ending_with_A120": 41927,
+ "A120_occurrences": 41927,
+ "terminal_groups_shared": 4495,
+ "first_groups_all_S_A005": true,
+ "validation_cutoff": "2024-08-13 00:00:00",
+ "test_cutoff": "2024-08-25 00:00:00",
+ "counts": {
+  "development": 24845,
+  "open_at_validation": 253,
+  "validation": 3911,
+  "validation_arrivals": 4247,
+  "train": 29009,
+  "open_at_test": 336,
+  "test": 12582
+ },
+ "open_at_test_mean_h": 68.31812251984127,
+ "same_day_share": {
+  "validation_labelled": 0.5868064433648683,
+  "validation_arrivals": 0.5403814457263951
+ },
+ "train_same_day": 15626,
+ "test": {
+  "orders": 12582,
+  "same_day": 6572,
+  "mean_duration_h": 24.862578926685387,
+  "median_same_h": 2.430277777777778,
+  "median_overnight_h": 32.46763888888889,
+  "at_least_24h": 4256,
+  "under_24h": 8326,
+  "under_24h_crossing": 1754,
+  "dates": 37,
+  "share_both_endpoints": 2255,
+  "last_date_orders": 216,
+  "last_date_same_day": 216,
+  "forecasts": 71746,
+  "forecasts_after_arrival_date": 13819,
+  "orders_with_forecast_after_arrival_date": 4858,
+  "forecasts_within_one_minute": 2934
+ },
+ "prediction_times": 240350,
+ "prediction_times_after_simultaneous_events": 43929,
+ "cells": {
+  "boost_BB": 765.8686940716638,
+  "boost_BS": 198.02974354625687,
+  "boost_BX": 1386.8067278242381,
+  "boost_SB": 870.9073340363462,
+  "boost_SS": 117.47677547253446,
+  "boost_SX": 1694.7917984092865,
+  "median_BB": 846.8551362695638,
+  "median_BS": 234.718227085024,
+  "median_BX": 1516.2334669119587,
+  "median_SB": 890.7067523837279,
+  "median_SS": 126.44270913036547,
+  "median_SX": 1726.4377494321632
+ },
+ "effects_boost": {
+  "E": -567.8389505254069,
+  "T": 105.03863996468249,
+  "D": -648.3919185991293,
+  "T_S": -80.55296807372241,
+  "T_X": 307.98507058504833,
+  "I": -185.59160803840496
+ },
+ "median_effects": {
+  "T": 43.85161611416413,
+  "T_S": -108.27551795465854
+ },
+ "overnight_share_of_abs_error": 0.8649408595434189,
+ "orders_worse_under_same_day_fit": {
+  "all": 6722,
+  "overnight": 5406
+ },
+ "T_equal_forecast_weight": 109.6046686076345,
+ "first_forecast": {
+  "BB": 1260.9411757214955,
+  "SB": 1381.4863334364704,
+  "T": 120.54515771497472,
+  "T_S": -199.1666755069896,
+  "T_X": 470.1535051250828,
+  "distinct_hour_weekday": 168
+ },
+ "arrival_date": {
+  "forecasts": 57927,
+  "orders": 12582,
+  "BB": 1137.824885069116,
+  "SB": 1302.693689523109,
+  "T": 164.86880445399325,
+  "additive_contribution": 68.17464818817623,
+  "later_contribution": 36.86399177650625
+ },
+ "mean_signed_error_per_order": {
+  "boost_B_B": -517.0245256204821,
+  "boost_B_S": 93.56583081955839,
+  "boost_B_X": -1184.7116841103234,
+  "boost_S_B": -832.0632631123907,
+  "boost_S_S": -63.52268894433668,
+  "boost_S_X": -1672.4706929680397
+ },
+ "pooled_clock": {
+  "coverage_pct": 47.49174599810429,
+  "mae": 196.12967505612968,
+  "delta": -569.739019015534,
+  "placement": 1.9000684901271825
+ },
+ "clock_extremes": {
+  "coverage_min": {
+   "hour": 13.0,
+   "n": 5179.0,
+   "coverage": 41.16197742807185,
+   "mae": 193.0042832493647
+  },
+  "coverage_max": {
+   "hour": 22.0,
+   "n": 6697.0,
+   "coverage": 53.226831982196785,
+   "mae": 198.61671452572426
+  },
+  "mae_min": {
+   "hour": 17.0,
+   "n": 5785.0,
+   "coverage": 45.978381815291684,
+   "mae": 183.44057888372365
+  },
+  "mae_max": {
+   "hour": 9.0,
+   "n": 5456.0,
+   "coverage": 43.36353520902877,
+   "mae": 216.6776118051532
+  }
+ },
+ "break_even_overnight_share": 0.20732324781323963,
+ "T_date_bootstrap_other_seed": [
+  86.26429612816466,
+  122.00084524026511
+ ],
+ "refit_float64": {
+  "BB": 765.8686940716638,
+  "SB": 870.9073340363462,
+  "BS": 198.02974354625687,
+  "SS": 117.47677547253446,
+  "T": 105.03863996468249
+ },
+ "comparisons_failed": []
+}

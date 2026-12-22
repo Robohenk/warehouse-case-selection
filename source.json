@@ -1,0 +1,24 @@
+{
+  "title": "Warehouse outbound event log",
+  "citation": "P, E (2025). Warehouse outbound event log. figshare. Dataset. https://doi.org/10.6084/m9.figshare.29500898.v1",
+  "version": 1,
+  "record": "https://figshare.com/articles/dataset/Warehouse_outbound_event_log/29500898",
+  "paper": "https://doi.org/10.48550/arXiv.2509.18986",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_source": "Figshare landing page, Licence section. The API license fields were empty.",
+  "file": "outbound_2024_06_10_obfuscated.csv",
+  "file_id": 56054435,
+  "download_url": "https://ndownloader.figshare.com/files/56054435",
+  "bytes": 73123087,
+  "supplied_md5": "10b6913de29a7099c28dbed9cc387866",
+  "sha256": "2e6767ddd724304fe3716b0c768233e4a8db520f25780ce5ccd3795811348416",
+  "fields": {
+    "case:concept:name": "order",
+    "concept:name": "activity",
+    "time:timestamp": "time"
+  },
+  "time_reference": "UTC, whole seconds, 86400-second days",
+  "read_as": "Comma-separated UTF-8. Preserve strings, including literal NA codes. Treat empty strings as missing.",
+  "selection": "Later-period file from the original release, matching the paper's 41,927 orders and 330,709 events. No reapplication of earlier duration or shipment screens."
+}
